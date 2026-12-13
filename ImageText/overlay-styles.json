@@ -1,0 +1,358 @@
+{
+  "111": {
+    "4": {
+      "box": [
+        326,
+        115,
+        477,
+        181
+      ],
+      "angle": -11,
+      "size": 21,
+      "alpha": 88,
+      "ink": "dark",
+      "suppression": 221
+    }
+  },
+  "134": {
+    "8": {
+      "box": [
+        183,
+        89,
+        215,
+        114
+      ],
+      "size": 11,
+      "alpha": 96,
+      "ink": "dark",
+      "suppression": 219
+    },
+    "9": {
+      "box": [
+        217,
+        89,
+        252,
+        114
+      ],
+      "size": 11,
+      "alpha": 102,
+      "ink": "light",
+      "suppression": 237
+    }
+  },
+  "150": {
+    "11": {
+      "box": [
+        69,
+        79,
+        187,
+        120
+      ],
+      "size": 21,
+      "alpha": 85,
+      "ink": "dark",
+      "suppression": 218
+    },
+    "12": {
+      "box": [
+        189,
+        156,
+        364,
+        183
+      ],
+      "size": 18,
+      "alpha": 89,
+      "ink": "dark",
+      "suppression": 208
+    }
+  },
+  "152": {
+    "13": {
+      "box": [
+        200,
+        247,
+        341,
+        324
+      ],
+      "angle": -13,
+      "size": 27,
+      "alpha": 92,
+      "ink": "dark",
+      "suppression": 216
+    }
+  },
+  "219": {
+    "14": {
+      "box": [
+        82,
+        238,
+        243,
+        322
+      ],
+      "angle": 25,
+      "size": 17,
+      "alpha": 94
+    }
+  },
+  "276": {
+    "21": {
+      "box": [
+        928,
+        361,
+        1019,
+        394
+      ],
+      "size": 22,
+      "alpha": 87,
+      "ink": null,
+      "suppression": 236
+    }
+  },
+  "294": {
+    "23": {
+      "box": [
+        418,
+        738,
+        745,
+        982
+      ],
+      "size": 130,
+      "alpha": 0,
+      "decal": true,
+      "color": [
+        246,
+        217,
+        177
+      ]
+    }
+  },
+  "298": {
+    "21": {
+      "box": [
+        770,
+        473,
+        818,
+        548
+      ],
+      "size": 24,
+      "angle": -14,
+      "alpha": 88,
+      "ink": "dark",
+      "suppression": 232
+    }
+  },
+  "312": {
+    "24": {
+      "box": [
+        267,
+        783,
+        501,
+        933
+      ],
+      "size": 62,
+      "angle": 0,
+      "alpha": 0,
+      "decal": true,
+      "clear_box": [
+        10,
+        201,
+        563,
+        1052
+      ]
+    }
+  },
+  "33": {
+    "34": {
+      "size": 91,
+      "alpha": 103,
+      "ink": "light",
+      "suppression": 231
+    },
+    "26": {
+      "size": 40,
+      "alpha": 90,
+      "ink": "light",
+      "suppression": 231
+    },
+    "35": {
+      "size": 38,
+      "alpha": 96,
+      "ink": "light",
+      "suppression": 231
+    },
+    "36": {
+      "size": 34,
+      "alpha": 86,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "37": {
+      "size": 37,
+      "alpha": 84,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "38": {
+      "size": 33,
+      "alpha": 86,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "39": {
+      "size": 25,
+      "alpha": 88,
+      "ink": "light",
+      "suppression": 231
+    },
+    "29": {
+      "size": 25,
+      "alpha": 88,
+      "ink": "light",
+      "suppression": 231
+    },
+    "40": {
+      "size": 23,
+      "alpha": 98,
+      "align": "left",
+      "ink": "dark",
+      "suppression": 200
+    },
+    "41": {
+      "size": 22,
+      "alpha": 98,
+      "align": "left",
+      "ink": "dark",
+      "suppression": 200
+    },
+    "42": {
+      "size": 20,
+      "alpha": 74,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "43": {
+      "size": 30,
+      "alpha": 89,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "44": {
+      "size": 30,
+      "alpha": 89,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "45": {
+      "size": 30,
+      "alpha": 89,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "46": {
+      "size": 30,
+      "alpha": 89,
+      "ink": "dark",
+      "suppression": 200
+    },
+    "47": {
+      "size": 27,
+      "alpha": 86,
+      "ink": "dark",
+      "suppression": 200
+    }
+  },
+  "341": {
+    "4": {
+      "box": [
+        28,
+        151,
+        210,
+        232
+      ],
+      "size": 26,
+      "angle": -16,
+      "alpha": 85,
+      "ink": "dark",
+      "suppression": 220
+    }
+  },
+  "409": {
+    "56": {
+      "box": [
+        252,
+        302,
+        525,
+        355
+      ],
+      "size": 40,
+      "alpha": 0,
+      "keep_ink": true,
+      "decal": true,
+      "color": [
+        250,
+        244,
+        225
+      ]
+    }
+  },
+  "502": {
+    "21": {
+      "box": [
+        1218,
+        352,
+        1287,
+        472
+      ],
+      "size": 31,
+      "angle": 0,
+      "alpha": 85,
+      "ink": "dark",
+      "suppression": 215
+    }
+  },
+  "544": {
+    "26": {
+      "box": [
+        31,
+        91,
+        171,
+        131
+      ],
+      "size": 23,
+      "angle": 23,
+      "alpha": 106,
+      "ink": "light",
+      "suppression": 235
+    },
+    "27": {
+      "box": [
+        106,
+        144,
+        174,
+        174
+      ],
+      "size": 12,
+      "angle": 18,
+      "alpha": 103,
+      "ink": "light",
+      "suppression": 217
+    }
+  },
+  "72": {
+    "80": {
+      "box": [
+        398,
+        1075,
+        1497,
+        1305
+      ],
+      "size": 62,
+      "angle": -12,
+      "alpha": 83,
+      "align": "left",
+      "ink": "dark",
+      "suppression": 205,
+      "keep_ink": true
+    }
+  }
+}

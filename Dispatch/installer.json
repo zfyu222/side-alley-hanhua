@@ -1,0 +1,25 @@
+{
+  "exe": "Side Alley.exe",
+  "exe_sha256": "3d59bb9c93da9d1de4c79256c8b3d0ba7c0ec75edb1e7c4e995880f0dc6832f5",
+  "steam_app_id": "3085660",
+  "originals": [
+    {
+      "path": "Side Alley_Data/level1",
+      "sha256": "5052a1b6da4c17a574af6faab6ece96b2afcee878a0ed1e371c4870e7741cfe5"
+    },
+    {
+      "path": "Side Alley_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "a218c665ac7c4d677bb116895d63e1246637edfa83c7c470282d3fccecb5bda2"
+    },
+    {
+      "path": "Side Alley_Data/resources.assets",
+      "sha256": "bfb7233d2af3e21c5812f3697819ce016ea47b630128b9ac38ebc417b8d29746"
+    },
+    {
+      "path": "Side Alley_Data/sharedassets1.assets",
+      "sha256": "2d09c68f065f41160da282b3b7d95296b6c713855b1e2909c3b96f44f579ff9e"
+    }
+  ],
+  "legacy": [],
+  "strict_original_hashes": true
+}

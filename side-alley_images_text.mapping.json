@@ -1,0 +1,4410 @@
+{
+  "schema": 2,
+  "csv_sha256": "af5a4579a1a9730a920cd1d9541bbce3ab0a5a4de7bc09dc89cd22ac96c4e5f5",
+  "records": 81,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "13b270e3c5e2414a46086a6524a638f4a9dbdeffbbcfdf1a9eb0b5c5500b009e",
+      "region_id": "confirmed-13b270e3c5e2414a-0",
+      "box": [
+        919.68,
+        318.6,
+        1351.68,
+        577.8
+      ],
+      "sources": [
+        {
+          "path": "resources_146_toiletCloseup3.png",
+          "file_sha256": "f54c5737c47a36335ddac30f1c95dce63ae8bab7dc932c52ec415bf0db8cdfd8",
+          "image_id": "13b270e3c5e2414a46086a6524a638f4a9dbdeffbbcfdf1a9eb0b5c5500b009e",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 146,
+            "name": "toiletCloseup3",
+            "sprites": [
+              {
+                "path_id": 300,
+                "name": "toiletCloseup3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "墙面红色字三行合成一句。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\7.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "89258a301d731e9bd420eef6596050a6af20b7aef9bd78b30ecd7686156e66c8",
+      "region_id": "confirmed-89258a301d731e9b-0",
+      "box": [
+        59.392,
+        61.944,
+        1984.512,
+        653.616
+      ],
+      "sources": [
+        {
+          "path": "resources_54_deceased.png",
+          "file_sha256": "1ae147db1874ac24a2e3ff38681975ddae8d30cfc17c2e20497b4fc971475675",
+          "image_id": "89258a301d731e9bd420eef6596050a6af20b7aef9bd78b30ecd7686156e66c8",
+          "width": 2048,
+          "height": 712,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 54,
+            "name": "deceased",
+            "sprites": [
+              {
+                "path_id": 214,
+                "name": "deceased"
+              }
+            ]
+          }
+        },
+        {
+          "path": "resources_86_deceased_1.png",
+          "file_sha256": "1ae147db1874ac24a2e3ff38681975ddae8d30cfc17c2e20497b4fc971475675",
+          "image_id": "89258a301d731e9bd420eef6596050a6af20b7aef9bd78b30ecd7686156e66c8",
+          "width": 2048,
+          "height": 712,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 86,
+            "name": "deceased 1",
+            "sprites": [
+              {
+                "path_id": 244,
+                "name": "deceased 1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "倾斜的红印章内清晰可见一个词。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\50.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "0856b748af2452f821ef2a8637a667103edf8d94e5dd55d278dc58af2ad6e6ca",
+      "region_id": "confirmed-0856b748af2452f8-0",
+      "box": [
+        81.0,
+        231.24,
+        925.0,
+        328.248
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_3_Nimavoha-logga.png",
+          "file_sha256": "cab750eec848d41dca6c0642cb0948a5e53638b73111086377e3416e11ff9775",
+          "image_id": "0856b748af2452f821ef2a8637a667103edf8d94e5dd55d278dc58af2ad6e6ca",
+          "width": 1000,
+          "height": 376,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 3,
+            "name": "Nimavoha-logga",
+            "sprites": [
+              {
+                "path_id": 5,
+                "name": "Nimavoha-logga"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "公司标志底部一行小写英文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\3.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "baee78a434aedd98d24728240546f0c4d5de9eee2bfeca901b3062e4b3a625fc",
+      "region_id": "confirmed-baee78a434aedd98-0",
+      "box": [
+        320.0,
+        117.504,
+        490.496,
+        182.784
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_111_jaspersNote_perspective4.png",
+          "file_sha256": "5c25d48693dde5e301dce3935efde909fae6fbc923548c6ddf9bde86ad28b347",
+          "image_id": "baee78a434aedd98d24728240546f0c4d5de9eee2bfeca901b3062e4b3a625fc",
+          "width": 512,
+          "height": 408,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 111,
+            "name": "jaspersNote_perspective4",
+            "sprites": [
+              {
+                "path_id": 872,
+                "name": "jaspersNote_perspective4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大纸卡后可辨出 YOU、ME 和 FUN，词间是加号和等号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\63.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+      "region_id": "confirmed-2f9adfd2cb8c315d-0",
+      "box": [
+        28.672,
+        4.33,
+        2033.664,
+        336.008
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_125_isDaveALoser3.png",
+          "file_sha256": "fd8ff7086549c9d0bf2f2339792e07fb9ebc076c527bd7b9b8688dc9e2eed248",
+          "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+          "width": 2048,
+          "height": 866,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 125,
+            "name": "isDaveALoser3",
+            "sprites": [
+              {
+                "path_id": 886,
+                "name": "isDaveALoser3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手绘提问下方有两个方向选项，箭头各指一侧。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\21.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+      "region_id": "confirmed-2f9adfd2cb8c315d-1",
+      "box": [
+        133.12,
+        466.774,
+        841.728,
+        712.718
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_125_isDaveALoser3.png",
+          "file_sha256": "fd8ff7086549c9d0bf2f2339792e07fb9ebc076c527bd7b9b8688dc9e2eed248",
+          "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+          "width": 2048,
+          "height": 866,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 125,
+            "name": "isDaveALoser3",
+            "sprites": [
+              {
+                "path_id": 886,
+                "name": "isDaveALoser3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手绘提问下方有两个方向选项，箭头各指一侧。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\21.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+      "region_id": "confirmed-2f9adfd2cb8c315d-2",
+      "box": [
+        1069.056,
+        457.248,
+        1845.248,
+        702.326
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_125_isDaveALoser3.png",
+          "file_sha256": "fd8ff7086549c9d0bf2f2339792e07fb9ebc076c527bd7b9b8688dc9e2eed248",
+          "image_id": "2f9adfd2cb8c315d7a85a9cd7a2ed89e2c1769cfdbab697f188c313edf5f6490",
+          "width": 2048,
+          "height": 866,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 125,
+            "name": "isDaveALoser3",
+            "sprites": [
+              {
+                "path_id": 886,
+                "name": "isDaveALoser3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手绘提问下方有两个方向选项，箭头各指一侧。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\21.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "ca6eb076ddc3a4673c555ef5cd9c817c27084d75158a739c6c24028df9302244",
+      "region_id": "confirmed-ca6eb076ddc3a467-0",
+      "box": [
+        181.64,
+        89.136,
+        215.08,
+        115.134
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_134_officeEntrance4.png",
+          "file_sha256": "dc143cf2af0d5872831346fb10aa54229d6aee84d58c8d9e03fb37f8f7570a05",
+          "image_id": "ca6eb076ddc3a4673c555ef5cd9c817c27084d75158a739c6c24028df9302244",
+          "width": 760,
+          "height": 1238,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 134,
+            "name": "officeEntrance4",
+            "sprites": [
+              {
+                "path_id": 895,
+                "name": "officeEntrance4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "门框上有一绿一蓝两块瑞典语标牌，均分两行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\67.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "ca6eb076ddc3a4673c555ef5cd9c817c27084d75158a739c6c24028df9302244",
+      "region_id": "confirmed-ca6eb076ddc3a467-1",
+      "box": [
+        214.32,
+        90.374,
+        251.56,
+        113.896
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_134_officeEntrance4.png",
+          "file_sha256": "dc143cf2af0d5872831346fb10aa54229d6aee84d58c8d9e03fb37f8f7570a05",
+          "image_id": "ca6eb076ddc3a4673c555ef5cd9c817c27084d75158a739c6c24028df9302244",
+          "width": 760,
+          "height": 1238,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 134,
+            "name": "officeEntrance4",
+            "sprites": [
+              {
+                "path_id": 895,
+                "name": "officeEntrance4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "门框上有一绿一蓝两块瑞典语标牌，均分两行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\67.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "a0354635f4dc784c9c7c2fc857df433fe5e0c4d6e0eeccdfb72edf1f17339a48",
+      "region_id": "confirmed-a0354635f4dc784c-0",
+      "box": [
+        300.888,
+        202.376,
+        719.584,
+        518.28
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_140_loversTalk4.png",
+          "file_sha256": "1a27dc2d551137194edfdd333988e506f7d977bf0f8bc4ee5a1ddf04edc04721",
+          "image_id": "a0354635f4dc784c9c7c2fc857df433fe5e0c4d6e0eeccdfb72edf1f17339a48",
+          "width": 1592,
+          "height": 1234,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 140,
+            "name": "loversTalk4",
+            "sprites": [
+              {
+                "path_id": 901,
+                "name": "loversTalk4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸条上写着对 Alison 的留言，two 和 CALL ME 下有强调线。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\58.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "25717517422cc9434c036f750dafb2f6bc6883a6205412f827717e1371a3a6c2",
+      "region_id": "confirmed-25717517422cc943-0",
+      "box": [
+        73.216,
+        75.264,
+        186.88,
+        117.12
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_150_noteMultiB.png",
+          "file_sha256": "c684e55ed70df91a806847d395bff2fdf47b18e4f042a3bb0faf651e6f61da80",
+          "image_id": "25717517422cc9434c036f750dafb2f6bc6883a6205412f827717e1371a3a6c2",
+          "width": 512,
+          "height": 384,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 150,
+            "name": "noteMultiB",
+            "sprites": [
+              {
+                "path_id": 910,
+                "name": "noteMultiB"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸条上有发给 Dave 的字样，后三行部分字迹断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\14.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "25717517422cc9434c036f750dafb2f6bc6883a6205412f827717e1371a3a6c2",
+      "region_id": "confirmed-25717517422cc943-1",
+      "box": [
+        174.08,
+        158.976,
+        372.736,
+        183.168
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_150_noteMultiB.png",
+          "file_sha256": "c684e55ed70df91a806847d395bff2fdf47b18e4f042a3bb0faf651e6f61da80",
+          "image_id": "25717517422cc9434c036f750dafb2f6bc6883a6205412f827717e1371a3a6c2",
+          "width": 512,
+          "height": 384,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 150,
+            "name": "noteMultiB",
+            "sprites": [
+              {
+                "path_id": 910,
+                "name": "noteMultiB"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸条上有发给 Dave 的字样，后三行部分字迹断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\14.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "df4cf40dc88f067d2cb69c8d489881446a43ef2c25a5566d5b607fcee6ba5a38",
+      "region_id": "confirmed-df4cf40dc88f067d-0",
+      "box": [
+        207.872,
+        244.992,
+        344.064,
+        320.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_152_noteBossOilified.png",
+          "file_sha256": "abcfc0c26c4c1630173fb622ee43f47c1ca5266f00e19842d2f2a87e09915132",
+          "image_id": "df4cf40dc88f067d2cb69c8d489881446a43ef2c25a5566d5b607fcee6ba5a38",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 152,
+            "name": "noteBossOilified",
+            "sprites": [
+              {
+                "path_id": 912,
+                "name": "noteBossOilified"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "灰白纸条仅左上称呼可以辨出，正文笔画破碎。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\71.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+      "region_id": "confirmed-388f467d6165c883-0",
+      "box": [
+        171.38,
+        170.95,
+        708.928,
+        927.075
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_183_joanneStudyBookCover6.png",
+          "file_sha256": "316c52265bc0c034af0c90ca97e512f032878f4408254bd25390f9c28757dfbc",
+          "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+          "width": 836,
+          "height": 1315,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 183,
+            "name": "joanneStudyBookCover6",
+            "sprites": [
+              {
+                "path_id": 943,
+                "name": "joanneStudyBookCover6"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大封面后可读标题、院系和署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\82.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+      "region_id": "confirmed-388f467d6165c883-1",
+      "box": [
+        201.476,
+        982.305,
+        694.716,
+        1074.355
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_183_joanneStudyBookCover6.png",
+          "file_sha256": "316c52265bc0c034af0c90ca97e512f032878f4408254bd25390f9c28757dfbc",
+          "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+          "width": 836,
+          "height": 1315,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 183,
+            "name": "joanneStudyBookCover6",
+            "sprites": [
+              {
+                "path_id": 943,
+                "name": "joanneStudyBookCover6"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大封面后可读标题、院系和署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\82.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+      "region_id": "confirmed-388f467d6165c883-2",
+      "box": [
+        171.38,
+        1092.765,
+        708.928,
+        1174.295
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_183_joanneStudyBookCover6.png",
+          "file_sha256": "316c52265bc0c034af0c90ca97e512f032878f4408254bd25390f9c28757dfbc",
+          "image_id": "388f467d6165c883b6d31ad10461233eb94a5338681a301bc1a2d3de76f22cba",
+          "width": 836,
+          "height": 1315,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 183,
+            "name": "joanneStudyBookCover6",
+            "sprites": [
+              {
+                "path_id": 943,
+                "name": "joanneStudyBookCover6"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大封面后可读标题、院系和署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\82.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "47549c9cf384761abb9562795f3ce5d8993857324101963af398e365ee2f1613",
+      "region_id": "confirmed-47549c9cf384761a-0",
+      "box": [
+        374.784,
+        259.776,
+        405.504,
+        272.448
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_217_stoneMask2.png",
+          "file_sha256": "ab23d9b5294f1965af6d7fee61981a385fcbc31c696b0a721f703f05c9a4175d",
+          "image_id": "47549c9cf384761abb9562795f3ce5d8993857324101963af398e365ee2f1613",
+          "width": 1024,
+          "height": 576,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 217,
+            "name": "stoneMask2",
+            "sprites": [
+              {
+                "path_id": 977,
+                "name": "stoneMask2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "等高图在放大后露出可辨认的高度标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\28.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "47549c9cf384761abb9562795f3ce5d8993857324101963af398e365ee2f1613",
+      "region_id": "confirmed-47549c9cf384761a-1",
+      "box": [
+        448.512,
+        328.32,
+        480.256,
+        342.144
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_217_stoneMask2.png",
+          "file_sha256": "ab23d9b5294f1965af6d7fee61981a385fcbc31c696b0a721f703f05c9a4175d",
+          "image_id": "47549c9cf384761abb9562795f3ce5d8993857324101963af398e365ee2f1613",
+          "width": 1024,
+          "height": 576,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 217,
+            "name": "stoneMask2",
+            "sprites": [
+              {
+                "path_id": 977,
+                "name": "stoneMask2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "等高图在放大后露出可辨认的高度标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\28.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "1751665a51eb2e7dd6fab65df7379b4e214258629394c6ff64772d8cd001cb89",
+      "region_id": "confirmed-1751665a51eb2e7d-0",
+      "box": [
+        67.818,
+        234.166,
+        259.461,
+        359.218
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_219_cover2.png",
+          "file_sha256": "ad1f1fb762769e171aa7d67eb1bbb23311a5d46666283394ee31c87868a58a7f",
+          "image_id": "1751665a51eb2e7dd6fab65df7379b4e214258629394c6ff64772d8cd001cb89",
+          "width": 381,
+          "height": 613,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 219,
+            "name": "cover2",
+            "sprites": [
+              {
+                "path_id": 979,
+                "name": "cover2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "斜置封面仍可辨书名，细小院系行不完整。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\9.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "9ca4627da088557cfcb4e034591e04d5855d4afc948fe6c8664b2d1d0bba9c10",
+      "region_id": "confirmed-9ca4627da088557c-0",
+      "box": [
+        565.488,
+        1116.864,
+        1137.024,
+        1584.576
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_223_scientificArticle3.png",
+          "file_sha256": "1b1bfaca30ece1bf656321c488ff32a35914efaeaffcfbbbdde23759c3ff9fa8",
+          "image_id": "9ca4627da088557cfcb4e034591e04d5855d4afc948fe6c8664b2d1d0bba9c10",
+          "width": 1512,
+          "height": 2016,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "scientificArticle3",
+            "sprites": [
+              {
+                "path_id": 983,
+                "name": "scientificArticle3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "撕页右栏在原图放大后可连续阅读，末尾与左栏均被裁断。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\c6110d9953c5db82559c822dd46aaad0c31306cd975856b66aac77721e37005a\\57.png",
+        "package_hash": "d669a63761254cebaf1e5eeb6df7a45aedde08066c0f7f94e205b377183809b4"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "fb604dd8a343e64f65887d51ef7f8cca9c011f7eef845910bb1378ad4771752c",
+      "region_id": "confirmed-fb604dd8a343e64f-0",
+      "box": [
+        85.14,
+        28.672,
+        1835.24,
+        1298.432
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_271_thisWay3.png",
+          "file_sha256": "9d904d2dc73ab4ade02ff9f0181f29d13316560230d67724bfa5850a4d1fc4f2",
+          "image_id": "fb604dd8a343e64f65887d51ef7f8cca9c011f7eef845910bb1378ad4771752c",
+          "width": 1892,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 271,
+            "name": "thisWay3",
+            "sprites": [
+              {
+                "path_id": 1030,
+                "name": "thisWay3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "两行横置手绘 This Way，下面的箭头有独立空间。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\88.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "2867a1f7ce92c2c2a01f2b6e9e7f25b396f18f23efa8a6816f61811bf7f29c20",
+      "region_id": "confirmed-2867a1f7ce92c2c2-0",
+      "box": [
+        935.04,
+        362.612,
+        1015.68,
+        394.892
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_276_oilified_27N_4.png",
+          "file_sha256": "53b6c5531a69af0783e7d1590b8dbf3836a7d102b5ed929fe49c60e0d05560b9",
+          "image_id": "2867a1f7ce92c2c2a01f2b6e9e7f25b396f18f23efa8a6816f61811bf7f29c20",
+          "width": 1920,
+          "height": 1076,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 276,
+            "name": "oilified_27N_4",
+            "sprites": [
+              {
+                "path_id": 1035,
+                "name": "oilified_27N_4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大黄色牌子后中间一行可辨，两端小字模糊。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\14.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "3b79bc27a73951c1c94586596e00415d5d638196eef2f6e409044d959f7f7514",
+      "region_id": "confirmed-3b79bc27a73951c1-0",
+      "box": [
+        549.882,
+        506.822,
+        585.822,
+        529.641
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_293_officeEntrance3.png",
+          "file_sha256": "1c09763bc196a97882e2447b1fb3f84fa7518c98367017bb89810d7f236936d2",
+          "image_id": "3b79bc27a73951c1c94586596e00415d5d638196eef2f6e409044d959f7f7514",
+          "width": 1797,
+          "height": 1201,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 293,
+            "name": "officeEntrance3",
+            "sprites": [
+              {
+                "path_id": 1052,
+                "name": "officeEntrance3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "入口墙牌大字读作 ege，上排只清楚看见数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\24.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "53492b2c2582b91c6d170b9e86eaaff8b092749274e7c96f1158c6ea3365c8df",
+      "region_id": "confirmed-53492b2c2582b91c-0",
+      "box": [
+        229.376,
+        322.56,
+        1880.064,
+        1061.376
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_294_loser2_oilified.png",
+          "file_sha256": "940a60f2a6dacf7738c9a4274f8219902aadd59cbfca3282400f515b33c0d924",
+          "image_id": "53492b2c2582b91c6d170b9e86eaaff8b092749274e7c96f1158c6ea3365c8df",
+          "width": 2048,
+          "height": 1536,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 294,
+            "name": "loser2_oilified",
+            "sprites": [
+              {
+                "path_id": 1053,
+                "name": "loser2_oilified"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "油画式文字的外轮廓可辨出 LOSER，下方有箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\30.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "5a945a279791669c7cf7faefab9fd259dec4496f910d8b35d9b2dc775c5d56e4",
+      "region_id": "confirmed-5a945a279791669c-0",
+      "box": [
+        768.0,
+        475.172,
+        812.16,
+        543.858
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_298_oilified_28E_2.png",
+          "file_sha256": "815977e18b9431ae80b8b536383b0c1a135579e5890629880a8e189c508e8d1e",
+          "image_id": "5a945a279791669c7cf7faefab9fd259dec4496f910d8b35d9b2dc775c5d56e4",
+          "width": 1920,
+          "height": 1126,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 298,
+            "name": "oilified_28E_2",
+            "sprites": [
+              {
+                "path_id": 1057,
+                "name": "oilified_28E_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "斜视黄色牌子中部清楚可辨 WELCOME，其他字形不足以确认。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\32.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "f3dcfafd46d32c37068c63e5dd3ed125881df8fd602103a378311b9bfd04b423",
+      "region_id": "confirmed-f3dcfafd46d32c37-0",
+      "box": [
+        208.896,
+        177.46,
+        645.12,
+        1047.948
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_312_goLeftHereFL.png",
+          "file_sha256": "b543c21321e4554d6306d9ff7025e9e84be813170638ee9919bc3da2f2319a84",
+          "image_id": "f3dcfafd46d32c37068c63e5dd3ed125881df8fd602103a378311b9bfd04b423",
+          "width": 2048,
+          "height": 1868,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 312,
+            "name": "goLeftHereFL",
+            "sprites": [
+              {
+                "path_id": 1070,
+                "name": "goLeftHereFL"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "文字分三行 GO、LEFT、HERE，保留下方箭头的空间。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\85.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "1f00c55d20dc66e79482681bcb7013d04324cda0cca2d00f7d8df719b3104b5b",
+      "region_id": "confirmed-1f00c55d20dc66e7-0",
+      "box": [
+        53.248,
+        58.548,
+        976.896,
+        186.714
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_330_STILLPOINT4.png",
+          "file_sha256": "35d4a9bc0c81ab5ce40f86d9d7fa42120e660f676fe40f04ba90acc79eb43274",
+          "image_id": "1f00c55d20dc66e79482681bcb7013d04324cda0cca2d00f7d8df719b3104b5b",
+          "width": 1024,
+          "height": 246,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 330,
+            "name": "STILLPOINT4",
+            "sprites": [
+              {
+                "path_id": 1087,
+                "name": "STILLPOINT4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "浅灰底白色牌面一行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\90.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-0",
+      "box": [
+        40.38,
+        39.984,
+        585.51,
+        97.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-1",
+      "box": [
+        349.287,
+        99.568,
+        570.704,
+        125.44
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-2",
+      "box": [
+        41.726,
+        142.688,
+        458.986,
+        173.264
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-3",
+      "box": [
+        79.414,
+        482.16,
+        257.759,
+        509.6
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-4",
+      "box": [
+        446.199,
+        519.008,
+        615.122,
+        548.016
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-5",
+      "box": [
+        445.526,
+        570.752,
+        623.198,
+        594.272
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-6",
+      "box": [
+        443.507,
+        624.848,
+        631.274,
+        664.048
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+      "region_id": "confirmed-2b810c0c747995fd-7",
+      "box": [
+        443.507,
+        682.08,
+        631.274,
+        702.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_332_evacPlanOilified2.png",
+          "file_sha256": "267885d6599e58d186e3fa9d8514f3dd752ff3d8d30bfea08d60f649b027af00",
+          "image_id": "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 332,
+            "name": "evacPlanOilified2",
+            "sprites": [
+              {
+                "path_id": 1089,
+                "name": "evacPlanOilified2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "英语疏散图标题、集合点与图例可辨，部分细则因原画滤镜断损。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\17.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-0",
+      "box": [
+        93.496,
+        104.448,
+        1420.536,
+        223.232
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-1",
+      "box": [
+        95.004,
+        237.568,
+        746.46,
+        292.864
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-2",
+      "box": [
+        1046.552,
+        237.568,
+        1422.044,
+        292.864
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-3",
+      "box": [
+        93.496,
+        327.68,
+        1241.084,
+        378.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-4",
+      "box": [
+        1248.624,
+        331.776,
+        1425.06,
+        391.168
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-5",
+      "box": [
+        95.004,
+        380.928,
+        1106.872,
+        432.128
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-6",
+      "box": [
+        129.688,
+        1286.144,
+        271.44,
+        1323.008
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-7",
+      "box": [
+        571.532,
+        1286.144,
+        808.288,
+        1323.008
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-8",
+      "box": [
+        110.084,
+        1335.296,
+        500.656,
+        1785.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-9",
+      "box": [
+        548.912,
+        1331.2,
+        901.784,
+        1769.472
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-10",
+      "box": [
+        1031.472,
+        1288.192,
+        1081.236,
+        1335.296
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-11",
+      "box": [
+        1131.0,
+        1284.096,
+        1340.612,
+        1353.728
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-12",
+      "box": [
+        1129.492,
+        1366.016,
+        1391.884,
+        1429.504
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-13",
+      "box": [
+        1129.492,
+        1441.792,
+        1422.044,
+        1509.376
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-14",
+      "box": [
+        1129.492,
+        1519.616,
+        1406.964,
+        1589.248
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+      "region_id": "confirmed-103b3cc82e8ddff8-15",
+      "box": [
+        1124.968,
+        1822.72,
+        1256.164,
+        1886.208
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_33_evacuationPlan2.png",
+          "file_sha256": "f041015a17fb0c15398717257e7cd5c282fa6c364ebbc9d6a978a0165e7ff272",
+          "image_id": "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+          "width": 1508,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 33,
+            "name": "evacuationPlan2",
+            "sprites": [
+              {
+                "path_id": 794,
+                "name": "evacuationPlan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "瑞典语和英语双语疏散图，放大可读页眉、两列细则和四个图例。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\5.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "0a05fa77b2f5ef695557e3f611c99aa48fa67375662580d1f407f16a111cf49c",
+      "region_id": "confirmed-0a05fa77b2f5ef69-0",
+      "box": [
+        151.04,
+        126.48,
+        341.504,
+        228.072
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_341_jaspersNote_perspective_otherSide1.png",
+          "file_sha256": "85ead566c3f271806ea7b1dbe5bd7dd29ae05451155580d8b8f41fdede8ef5d1",
+          "image_id": "0a05fa77b2f5ef695557e3f611c99aa48fa67375662580d1f407f16a111cf49c",
+          "width": 512,
+          "height": 408,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 341,
+            "name": "jaspersNote_perspective_otherSide1",
+            "sprites": [
+              {
+                "path_id": 1098,
+                "name": "jaspersNote_perspective_otherSide1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸片另一视角仍可辨认相同算式。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\3.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "2706c911530ac78a1d6abae5a979eb17d674d92bd0e9d69c4e84ef122e14414e",
+      "region_id": "confirmed-2706c911530ac78a-0",
+      "box": [
+        75.144,
+        121.38,
+        739.32,
+        397.8
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_342_title2.png",
+          "file_sha256": "aac64c2575fc36116a5901b0f76e3b0b6a9daec99889c18bd97d5000ee7a0983",
+          "image_id": "2706c911530ac78a1d6abae5a979eb17d674d92bd0e9d69c4e84ef122e14414e",
+          "width": 808,
+          "height": 510,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 342,
+            "name": "title2",
+            "sprites": [
+              {
+                "path_id": 1099,
+                "name": "title2"
+              }
+            ]
+          }
+        },
+        {
+          "path": "sharedassets1_422_title2.png",
+          "file_sha256": "aac64c2575fc36116a5901b0f76e3b0b6a9daec99889c18bd97d5000ee7a0983",
+          "image_id": "2706c911530ac78a1d6abae5a979eb17d674d92bd0e9d69c4e84ef122e14414e",
+          "width": 808,
+          "height": 510,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 422,
+            "name": "title2",
+            "sprites": [
+              {
+                "path_id": 1179,
+                "name": "title2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "主标题外有白框，所取范围位于框内。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\12.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "70292e3efa3e92873a6d0165d76ed4abb1b31bce5b47bc30409e98a885147c02",
+      "region_id": "confirmed-70292e3efa3e9287-0",
+      "box": [
+        290.816,
+        497.76,
+        1853.44,
+        993.888
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_346_jaspersNote5_lighter.png",
+          "file_sha256": "cce886201ee36696186746ed2791ed92027a263b2f05dc27011fb8789acb7b41",
+          "image_id": "70292e3efa3e92873a6d0165d76ed4abb1b31bce5b47bc30409e98a885147c02",
+          "width": 2048,
+          "height": 1632,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 346,
+            "name": "jaspersNote5_lighter",
+            "sprites": [
+              {
+                "path_id": 1103,
+                "name": "jaspersNote5_lighter"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "清晰的纸卡上是 YOU、ME 和 FUN 构成的算式。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\38.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "7981736128fb814451fa58568f63d49c30d81133a237a7fc951209b9d9445856",
+      "region_id": "confirmed-7981736128fb8144-0",
+      "box": [
+        170.28,
+        151.552,
+        1036.816,
+        1396.736
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_350_thisWayFL.png",
+          "file_sha256": "9ee85d66f4fa3fc75ede8a25384822bcd2efe1f3f93f7b3a5dee9b88b77dc076",
+          "image_id": "7981736128fb814451fa58568f63d49c30d81133a237a7fc951209b9d9445856",
+          "width": 1892,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 350,
+            "name": "thisWayFL",
+            "sprites": [
+              {
+                "path_id": 1107,
+                "name": "thisWayFL"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透视绘制的 THIS WAY，以下是单独的箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\40.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "edc7e938c9b27a56650e2a40bce38235137a74696a3f505a6606291d2c318d3e",
+      "region_id": "confirmed-edc7e938c9b27a56-0",
+      "box": [
+        371.13,
+        332.7,
+        626.56,
+        814.006
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_360_liftFloor3_3.png",
+          "file_sha256": "65869fa457cf64c017e0f00139a2f94dd50363ba33e59328fb0264f065b38bbb",
+          "image_id": "edc7e938c9b27a56650e2a40bce38235137a74696a3f505a6606291d2c318d3e",
+          "width": 890,
+          "height": 1109,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 360,
+            "name": "liftFloor3_3",
+            "sprites": [
+              {
+                "path_id": 1117,
+                "name": "liftFloor3_3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "红色点亮的楼层数字 3。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\82.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-0",
+      "box": [
+        275.598,
+        395.035,
+        367.83,
+        514.386
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-1",
+      "box": [
+        275.598,
+        541.282,
+        367.83,
+        660.633
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-2",
+      "box": [
+        275.598,
+        687.529,
+        367.83,
+        806.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-3",
+      "box": [
+        275.598,
+        833.776,
+        367.83,
+        953.127
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-4",
+      "box": [
+        275.598,
+        980.023,
+        367.83,
+        1099.374
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+      "region_id": "confirmed-2bf0cc7bb8c4c834-5",
+      "box": [
+        275.598,
+        1126.27,
+        367.83,
+        1245.621
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_364_intercom4.png",
+          "file_sha256": "6bdd091744b706b11bc6f5406d0bceecf9764c13bfb2a63dc78beeed8274b9ba",
+          "image_id": "2bf0cc7bb8c4c8343a78473cc0cb934f27840af2879137c25cc523a9cd788c7f",
+          "width": 1098,
+          "height": 1681,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 364,
+            "name": "intercom4",
+            "sprites": [
+              {
+                "path_id": 1121,
+                "name": "intercom4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属对讲机按钮可见从上至下的楼层数字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\18.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 55,
+      "image_id": "fd9f379728b4195e091f2a8001f880ee491984a26f99e842dde0831f6eaf37f0",
+      "region_id": "confirmed-fd9f379728b4195e-0",
+      "box": [
+        1211.418,
+        196.692,
+        1271.538,
+        256.94
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_377_Floor1Layout_3.png",
+          "file_sha256": "1446c95c9e8107467edfc5a197b55219e7b1ac3227596794bafe4fd0ed706214",
+          "image_id": "fd9f379728b4195e091f2a8001f880ee491984a26f99e842dde0831f6eaf37f0",
+          "width": 1503,
+          "height": 886,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 377,
+            "name": "Floor1Layout_3",
+            "sprites": [
+              {
+                "path_id": 1134,
+                "name": "Floor1Layout_3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "圆形地图定位标签三行写着 YOU ARE HERE。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\91.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 56,
+      "image_id": "cd0f567b02c3600bde9c5b866a245faa4db5286f0a988341c3c8ee9d82c7bfe4",
+      "region_id": "confirmed-cd0f567b02c3600b-0",
+      "box": [
+        247.968,
+        249.48,
+        564.48,
+        325.08
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_409_wallDebris4.png",
+          "file_sha256": "57f699171dcb9b8310218708a29bf51c8a9f3d0f84cd082bd3f19e5cc327b9c3",
+          "image_id": "cd0f567b02c3600bde9c5b866a245faa4db5286f0a988341c3c8ee9d82c7bfe4",
+          "width": 2016,
+          "height": 1512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 409,
+            "name": "wallDebris4",
+            "sprites": [
+              {
+                "path_id": 1166,
+                "name": "wallDebris4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "集装箱字样主体清楚，周边被胶条和痕迹遮挡。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\65.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "36b40f47de6f41bc55ee2b4ec19b5237a5dcd94203ff3cf2fc64afa4b3f38d07",
+      "region_id": "confirmed-36b40f47de6f41bc-0",
+      "box": [
+        959.244,
+        315.392,
+        1761.452,
+        1339.392
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_42_thisWayFR.png",
+          "file_sha256": "b85f7375643636b14c257f1e33c91012ce8caaa0fecaba2702eb64de27f2ab3c",
+          "image_id": "36b40f47de6f41bc55ee2b4ec19b5237a5dcd94203ff3cf2fc64afa4b3f38d07",
+          "width": 1892,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 42,
+            "name": "thisWayFR",
+            "sprites": [
+              {
+                "path_id": 803,
+                "name": "thisWayFR"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右侧透视的 THIS WAY，以下是单独箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\23.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 57,
+      "image_id": "15e610c44f4f5cabfd526356e143e92ed1d6ef2a699c8adb30bb7815b0c71a63",
+      "region_id": "confirmed-15e610c44f4f5cab-0",
+      "box": [
+        72.402,
+        50.553,
+        1020.21,
+        354.282
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_435_exitSign2.png",
+          "file_sha256": "5c36efb9b403fbf1c21048a2553da756c53739a6d1891882bf09df64c7260984",
+          "image_id": "15e610c44f4f5cabfd526356e143e92ed1d6ef2a699c8adb30bb7815b0c71a63",
+          "width": 1097,
+          "height": 411,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 435,
+            "name": "exitSign2",
+            "sprites": [
+              {
+                "path_id": 1192,
+                "name": "exitSign2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "红底出口灯箱上是一行 EXIT。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\89.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+      "region_id": "confirmed-c439d4a462bb50fd-0",
+      "box": [
+        204.39,
+        149.504,
+        386.07,
+        366.592
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_439_elevatorPanelRight3.png",
+          "file_sha256": "d7d2031c9b6c587c6d3c75e7fe68f77f58fe264bbd755cdd2505a323b7343a79",
+          "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+          "width": 757,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 439,
+            "name": "elevatorPanelRight3",
+            "sprites": [
+              {
+                "path_id": 1196,
+                "name": "elevatorPanelRight3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "电梯面板四个数字依次是 3、2、1、0。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\58.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+      "region_id": "confirmed-c439d4a462bb50fd-1",
+      "box": [
+        204.39,
+        620.544,
+        386.07,
+        837.632
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_439_elevatorPanelRight3.png",
+          "file_sha256": "d7d2031c9b6c587c6d3c75e7fe68f77f58fe264bbd755cdd2505a323b7343a79",
+          "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+          "width": 757,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 439,
+            "name": "elevatorPanelRight3",
+            "sprites": [
+              {
+                "path_id": 1196,
+                "name": "elevatorPanelRight3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "电梯面板四个数字依次是 3、2、1、0。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\58.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+      "region_id": "confirmed-c439d4a462bb50fd-2",
+      "box": [
+        204.39,
+        1091.584,
+        386.07,
+        1308.672
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_439_elevatorPanelRight3.png",
+          "file_sha256": "d7d2031c9b6c587c6d3c75e7fe68f77f58fe264bbd755cdd2505a323b7343a79",
+          "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+          "width": 757,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 439,
+            "name": "elevatorPanelRight3",
+            "sprites": [
+              {
+                "path_id": 1196,
+                "name": "elevatorPanelRight3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "电梯面板四个数字依次是 3、2、1、0。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\58.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 58,
+      "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+      "region_id": "confirmed-c439d4a462bb50fd-3",
+      "box": [
+        204.39,
+        1562.624,
+        386.07,
+        1779.712
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_439_elevatorPanelRight3.png",
+          "file_sha256": "d7d2031c9b6c587c6d3c75e7fe68f77f58fe264bbd755cdd2505a323b7343a79",
+          "image_id": "c439d4a462bb50fdfe701aea55e900d77f2e6c25866a027f0b96094343ef4cca",
+          "width": 757,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 439,
+            "name": "elevatorPanelRight3",
+            "sprites": [
+              {
+                "path_id": 1196,
+                "name": "elevatorPanelRight3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "电梯面板四个数字依次是 3、2、1、0。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\58.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 59,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-0",
+      "box": [
+        1152.0,
+        488.16,
+        1200.0,
+        535.68
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 60,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-1",
+      "box": [
+        1155.84,
+        536.76,
+        1178.88,
+        569.16
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 61,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-2",
+      "box": [
+        1155.84,
+        584.28,
+        1178.88,
+        615.6
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 62,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-3",
+      "box": [
+        1155.84,
+        630.72,
+        1182.72,
+        664.2
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 63,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-4",
+      "box": [
+        1155.84,
+        676.08,
+        1182.72,
+        705.24
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 64,
+      "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+      "region_id": "confirmed-ac7d1fd684d80ece-5",
+      "box": [
+        1155.84,
+        722.52,
+        1180.8,
+        757.08
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_448_noteBoard3.png",
+          "file_sha256": "921da7a4bed8fef29b1ff9dcc0e611ce75f68245f971f282d5bf5e36842af3f3",
+          "image_id": "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 448,
+            "name": "noteBoard3",
+            "sprites": [
+              {
+                "path_id": 1204,
+                "name": "noteBoard3"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右边每格能确认短星期与标题，公告和部分细字不可辨。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\50.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 65,
+      "image_id": "21036d94e7ee08e142043330fd6e01cfd791a5e09e858fe129e752320979d1f2",
+      "region_id": "confirmed-21036d94e7ee08e1-0",
+      "box": [
+        362.496,
+        440.32,
+        1367.04,
+        1542.144
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_46_noteMarty2.png",
+          "file_sha256": "4cb2bcb98e41b75f0640ece1823fa9a50db278f64662d06e4fc061d7b8064338",
+          "image_id": "21036d94e7ee08e142043330fd6e01cfd791a5e09e858fe129e752320979d1f2",
+          "width": 1536,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 46,
+            "name": "noteMarty2",
+            "sprites": [
+              {
+                "path_id": 807,
+                "name": "noteMarty2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "紫色纸条能读清账目、金额和署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\9.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-0",
+      "box": [
+        708.48,
+        489.24,
+        748.8,
+        511.92
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-1",
+      "box": [
+        864.0,
+        621.0,
+        912.0,
+        641.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 66,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-2",
+      "box": [
+        979.2,
+        692.28,
+        1013.76,
+        713.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 67,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-3",
+      "box": [
+        1023.36,
+        696.6,
+        1056.0,
+        714.96
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 68,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-4",
+      "box": [
+        1006.08,
+        759.24,
+        1042.56,
+        779.76
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 69,
+      "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+      "region_id": "confirmed-1ad68ba97cb288f3-5",
+      "box": [
+        1029.12,
+        603.72,
+        1059.84,
+        631.8
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_476_stoneMask1.png",
+          "file_sha256": "ff5698f8a7d0ee46aaa15c1089757e987be793475ee65f6e8e6d07e1fed841eb",
+          "image_id": "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 476,
+            "name": "stoneMask1",
+            "sprites": [
+              {
+                "path_id": 1232,
+                "name": "stoneMask1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大可见等高线标注；只录入可以逐个确认的数字和单位。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\7.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+      "region_id": "confirmed-688ef895a2ff12fe-0",
+      "box": [
+        61.272,
+        141.96,
+        807.599,
+        655.72
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_492_isDaveALoserFR_2.png",
+          "file_sha256": "ccd11a2e86c579cf433bf2724a373f224e6f9d46fbece38d27c1c06a618eb356",
+          "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+          "width": 851,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 492,
+            "name": "isDaveALoserFR_2",
+            "sprites": [
+              {
+                "path_id": 1248,
+                "name": "isDaveALoserFR_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右向透视的白色涂写，保留问题和两侧箭头选项。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\35.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+      "region_id": "confirmed-688ef895a2ff12fe-1",
+      "box": [
+        93.61,
+        812.552,
+        254.449,
+        993.72
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_492_isDaveALoserFR_2.png",
+          "file_sha256": "ccd11a2e86c579cf433bf2724a373f224e6f9d46fbece38d27c1c06a618eb356",
+          "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+          "width": 851,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 492,
+            "name": "isDaveALoserFR_2",
+            "sprites": [
+              {
+                "path_id": 1248,
+                "name": "isDaveALoserFR_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右向透视的白色涂写，保留问题和两侧箭头选项。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\35.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+      "region_id": "confirmed-688ef895a2ff12fe-2",
+      "box": [
+        348.91,
+        853.112,
+        668.035,
+        1091.064
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_492_isDaveALoserFR_2.png",
+          "file_sha256": "ccd11a2e86c579cf433bf2724a373f224e6f9d46fbece38d27c1c06a618eb356",
+          "image_id": "688ef895a2ff12fe1827126b49b121a713e9fd802587ef340646049b0af79d20",
+          "width": 851,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 492,
+            "name": "isDaveALoserFR_2",
+            "sprites": [
+              {
+                "path_id": 1248,
+                "name": "isDaveALoserFR_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右向透视的白色涂写，保留问题和两侧箭头选项。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\35.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+      "region_id": "confirmed-a6320597c1385559-0",
+      "box": [
+        221.184,
+        77.76,
+        258.56,
+        89.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_498_noteMultiA.png",
+          "file_sha256": "85b3d9bc8fcc0d1875efef2eb266efcd81758c5e71af300d21390bb46ae60bb7",
+          "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+          "width": 512,
+          "height": 288,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 498,
+            "name": "noteMultiA",
+            "sprites": [
+              {
+                "path_id": 1254,
+                "name": "noteMultiA"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仿油画纸条的开头和结尾可辨，中间受笔画粘连影响。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\49.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 70,
+      "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+      "region_id": "confirmed-a6320597c1385559-1",
+      "box": [
+        156.672,
+        95.904,
+        317.44,
+        112.896
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_498_noteMultiA.png",
+          "file_sha256": "85b3d9bc8fcc0d1875efef2eb266efcd81758c5e71af300d21390bb46ae60bb7",
+          "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+          "width": 512,
+          "height": 288,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 498,
+            "name": "noteMultiA",
+            "sprites": [
+              {
+                "path_id": 1254,
+                "name": "noteMultiA"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仿油画纸条的开头和结尾可辨，中间受笔画粘连影响。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\49.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 71,
+      "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+      "region_id": "confirmed-a6320597c1385559-2",
+      "box": [
+        156.672,
+        185.76,
+        338.944,
+        217.152
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_498_noteMultiA.png",
+          "file_sha256": "85b3d9bc8fcc0d1875efef2eb266efcd81758c5e71af300d21390bb46ae60bb7",
+          "image_id": "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+          "width": 512,
+          "height": 288,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 498,
+            "name": "noteMultiA",
+            "sprites": [
+              {
+                "path_id": 1254,
+                "name": "noteMultiA"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仿油画纸条的开头和结尾可辨，中间受笔画粘连影响。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\773864bea2797d818c3999a42e512c0c81cc0e57ba0dc8596597c9a3fae7af24\\49.png",
+        "package_hash": "d425ad5990c7c1aa8f66bf6abd5e91946ea32a66d347f91cc98ecb9ee67a826d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "58e24b4adbecf52921a4b778bb5623b40dfc2f35a6817ef25a655ec61999918e",
+      "region_id": "confirmed-58e24b4adbecf529-0",
+      "box": [
+        1219.2,
+        325.08,
+        1290.24,
+        517.32
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_502_olified_23W_2.png",
+          "file_sha256": "620f9250ecd8f407161164bf76931e847727b7ac052c5d0fe6cc28106a5098be",
+          "image_id": "58e24b4adbecf52921a4b778bb5623b40dfc2f35a6817ef25a655ec61999918e",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 502,
+            "name": "olified_23W_2",
+            "sprites": [
+              {
+                "path_id": 1258,
+                "name": "olified_23W_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "黄色透视标牌中央可辨 WELCOME，细字与压缩笔画保留未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\18.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 72,
+      "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+      "region_id": "confirmed-939c61215c363ffc-0",
+      "box": [
+        288.0,
+        329.4,
+        491.52,
+        452.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_504_welcomePerspective_1.png",
+          "file_sha256": "03e246c1cbba06ee6f99d822d648c38af0e965d926a7aced67d3fc5f55229243",
+          "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 504,
+            "name": "welcomePerspective_1",
+            "sprites": [
+              {
+                "path_id": 1260,
+                "name": "welcomePerspective_1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "黄色迎宾牌可辨上中下三行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\51.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+      "region_id": "confirmed-939c61215c363ffc-1",
+      "box": [
+        243.84,
+        463.32,
+        503.04,
+        689.04
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_504_welcomePerspective_1.png",
+          "file_sha256": "03e246c1cbba06ee6f99d822d648c38af0e965d926a7aced67d3fc5f55229243",
+          "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 504,
+            "name": "welcomePerspective_1",
+            "sprites": [
+              {
+                "path_id": 1260,
+                "name": "welcomePerspective_1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "黄色迎宾牌可辨上中下三行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\51.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 73,
+      "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+      "region_id": "confirmed-939c61215c363ffc-2",
+      "box": [
+        247.68,
+        656.64,
+        504.96,
+        788.4
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_504_welcomePerspective_1.png",
+          "file_sha256": "03e246c1cbba06ee6f99d822d648c38af0e965d926a7aced67d3fc5f55229243",
+          "image_id": "939c61215c363ffcbca82f68e2063a503bbdf904fc4e0b71059ffa86d874ee52",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 504,
+            "name": "welcomePerspective_1",
+            "sprites": [
+              {
+                "path_id": 1260,
+                "name": "welcomePerspective_1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "黄色迎宾牌可辨上中下三行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\51.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+      "region_id": "confirmed-66bec9cd3a029f38-0",
+      "box": [
+        42.789,
+        258.232,
+        777.753,
+        665.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_50_isDaveALoserFL_2.png",
+          "file_sha256": "09666d4b0a560341ef26b97ac38d0467c9a6e3dbc5736bf15e1a7d5e17d0abe3",
+          "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+          "width": 839,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 50,
+            "name": "isDaveALoserFL_2",
+            "sprites": [
+              {
+                "path_id": 811,
+                "name": "isDaveALoserFL_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左向透视白字，下方两个答案各含方向箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\20.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+      "region_id": "confirmed-66bec9cd3a029f38-1",
+      "box": [
+        140.952,
+        867.984,
+        492.493,
+        1146.496
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_50_isDaveALoserFL_2.png",
+          "file_sha256": "09666d4b0a560341ef26b97ac38d0467c9a6e3dbc5736bf15e1a7d5e17d0abe3",
+          "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+          "width": 839,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 50,
+            "name": "isDaveALoserFL_2",
+            "sprites": [
+              {
+                "path_id": 811,
+                "name": "isDaveALoserFL_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左向透视白字，下方两个答案各含方向箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\20.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+      "region_id": "confirmed-66bec9cd3a029f38-2",
+      "box": [
+        573.037,
+        789.568,
+        745.871,
+        957.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_50_isDaveALoserFL_2.png",
+          "file_sha256": "09666d4b0a560341ef26b97ac38d0467c9a6e3dbc5736bf15e1a7d5e17d0abe3",
+          "image_id": "66bec9cd3a029f38a4db361b03b3cce871f093c66e8bf0b5c224d3d0c924b95d",
+          "width": 839,
+          "height": 1352,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 50,
+            "name": "isDaveALoserFL_2",
+            "sprites": [
+              {
+                "path_id": 811,
+                "name": "isDaveALoserFL_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左向透视白字，下方两个答案各含方向箭头。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\20.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "bf11541b5403831523ac9200823540e9cd43557dc98ad34c000eb41c991b0685",
+      "region_id": "confirmed-bf11541b54038315-0",
+      "box": [
+        1212.416,
+        293.276,
+        1699.84,
+        1051.684
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_51_goLeftHereFR.png",
+          "file_sha256": "b43f37bf4a9c0d31b0dd671eeedd0a0ecba4991b87a9faa1715195c6d58cb657",
+          "image_id": "bf11541b5403831523ac9200823540e9cd43557dc98ad34c000eb41c991b0685",
+          "width": 2048,
+          "height": 1868,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 51,
+            "name": "goLeftHereFR",
+            "sprites": [
+              {
+                "path_id": 812,
+                "name": "goLeftHereFR"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右向透视的 GO LEFT HERE，取文字区域，箭头独立。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\40.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 74,
+      "image_id": "6e7274113cc91440fafdf05dc423977b0105a7f5d8863d312ab702f8c73dc93f",
+      "region_id": "confirmed-6e7274113cc91440-0",
+      "box": [
+        460.8,
+        1570.816,
+        1579.008,
+        1818.624
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_523_stureTitle.png",
+          "file_sha256": "b728cad16986426d5cfb3e98117c4c139051166f6c2bb6f7e9b14e8363687594",
+          "image_id": "6e7274113cc91440fafdf05dc423977b0105a7f5d8863d312ab702f8c73dc93f",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 523,
+            "name": "stureTitle",
+            "sprites": [
+              {
+                "path_id": 1279,
+                "name": "stureTitle"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "线框字组成游戏标题 PSYCHOLOG。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\22.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "134f40ee105593a0cb9c4e11b1eb76aa9b3a1105c509c9ef61a076884a0862cc",
+      "region_id": "confirmed-134f40ee105593a0-0",
+      "box": [
+        81.92,
+        56.04,
+        1935.36,
+        1262.768
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_528_goLeftHere2.png",
+          "file_sha256": "2acc9978af1018a21357eb0fc729edbd3e559b03d688f6592de4962f6dbef133",
+          "image_id": "134f40ee105593a0cb9c4e11b1eb76aa9b3a1105c509c9ef61a076884a0862cc",
+          "width": 2048,
+          "height": 1868,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 528,
+            "name": "goLeftHere2",
+            "sprites": [
+              {
+                "path_id": 1284,
+                "name": "goLeftHere2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "正视方向提示，GO LEFT 和 HERE 分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\3.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 75,
+      "image_id": "b04ee04a29f4688318473e312a6a1551fe9f59eec6876c97a0dd1dd04fe54e90",
+      "region_id": "confirmed-b04ee04a29f46883-0",
+      "box": [
+        579.84,
+        273.24,
+        1269.12,
+        892.08
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_53_businessCardWorn4.png",
+          "file_sha256": "5481ffbf60e540092003f7834d5a0a9135652c3cd2aa028eaf9ccd9adbf10ce2",
+          "image_id": "b04ee04a29f4688318473e312a6a1551fe9f59eec6876c97a0dd1dd04fe54e90",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 53,
+            "name": "businessCardWorn4",
+            "sprites": [
+              {
+                "path_id": 814,
+                "name": "businessCardWorn4"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "便笺原图可以完整阅读，包含三个姓名首字母与红色按钮提示。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\35.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 74,
+      "image_id": "9498172abe7a770b33485ad741ad8cc484ffeaa4c16cad1fa7f5cab95203697c",
+      "region_id": "confirmed-9498172abe7a770b-0",
+      "box": [
+        0.0,
+        359.856,
+        459.0,
+        436.509
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_543_psychologForSideAlley1.png",
+          "file_sha256": "56384a5f9db929b4fc5072fe2dbf726c659cae1386c7553c72c97f20b19b736f",
+          "image_id": "9498172abe7a770b33485ad741ad8cc484ffeaa4c16cad1fa7f5cab95203697c",
+          "width": 459,
+          "height": 459,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 543,
+            "name": "psychologForSideAlley1",
+            "sprites": [
+              {
+                "path_id": 1299,
+                "name": "psychologForSideAlley1"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "人物插画底部破损风格字样可辨为 PSYCHOLOG。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\52.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "7817471ce64f07d857dd0a7aab03cf5e77c46d7db00d08cd8b20148a7726aa10",
+      "region_id": "confirmed-7817471ce64f07d8-0",
+      "box": [
+        43.745,
+        68.208,
+        629.255,
+        163.072
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_544_evacPlanOilifiedPerspective2.png",
+          "file_sha256": "30e1232fc0418956f0f9214e734c454d9f4934dacb14492a0c9668cc738fa99b",
+          "image_id": "7817471ce64f07d857dd0a7aab03cf5e77c46d7db00d08cd8b20148a7726aa10",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 544,
+            "name": "evacPlanOilifiedPerspective2",
+            "sprites": [
+              {
+                "path_id": 1300,
+                "name": "evacPlanOilifiedPerspective2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "斜视疏散图可辨顶部英语标题与办公楼名称，细则较模糊。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\24.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "7817471ce64f07d857dd0a7aab03cf5e77c46d7db00d08cd8b20148a7726aa10",
+      "region_id": "confirmed-7817471ce64f07d8-1",
+      "box": [
+        463.024,
+        152.88,
+        625.217,
+        185.024
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_544_evacPlanOilifiedPerspective2.png",
+          "file_sha256": "30e1232fc0418956f0f9214e734c454d9f4934dacb14492a0c9668cc738fa99b",
+          "image_id": "7817471ce64f07d857dd0a7aab03cf5e77c46d7db00d08cd8b20148a7726aa10",
+          "width": 673,
+          "height": 784,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 544,
+            "name": "evacPlanOilifiedPerspective2",
+            "sprites": [
+              {
+                "path_id": 1300,
+                "name": "evacPlanOilifiedPerspective2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "斜视疏散图可辨顶部英语标题与办公楼名称，细则较模糊。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\24.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 76,
+      "image_id": "362d3c9ff3801e5a2f3ec190a5a68732ec18f9608adee3af4258fa0eae4e3ec3",
+      "region_id": "confirmed-362d3c9ff3801e5a-0",
+      "box": [
+        1148.895,
+        1528.488,
+        1600.857,
+        1629.734
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_556_facadeWorn6.png",
+          "file_sha256": "65512c49cc6ff5c3fdd1d0fcb756031ca3ee41f22a25df7d3ea7641f4b7e8ed3",
+          "image_id": "362d3c9ff3801e5a2f3ec190a5a68732ec18f9608adee3af4258fa0eae4e3ec3",
+          "width": 1899,
+          "height": 1633,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 556,
+            "name": "facadeWorn6",
+            "sprites": [
+              {
+                "path_id": 1312,
+                "name": "facadeWorn6"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "楼外招牌可清楚看见 FIGHTBOX 大字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\11.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 77,
+      "image_id": "841761dcd427fd6b075094d189a2d4f34f798db0e40fb6172a9892c8a22eb90c",
+      "region_id": "confirmed-841761dcd427fd6b-0",
+      "box": [
+        168.883,
+        78.755,
+        975.506,
+        435.225
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_571_streetClosed2.png",
+          "file_sha256": "418ac98a9de5de924a51d5d57f5d7afce9635ad0dc8aa87ea9c8e158a6b501d7",
+          "image_id": "841761dcd427fd6b075094d189a2d4f34f798db0e40fb6172a9892c8a22eb90c",
+          "width": 1181,
+          "height": 829,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 571,
+            "name": "streetClosed2",
+            "sprites": [
+              {
+                "path_id": 1327,
+                "name": "streetClosed2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "施工警示牌上下各两行，清楚可读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\50.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 78,
+      "image_id": "841761dcd427fd6b075094d189a2d4f34f798db0e40fb6172a9892c8a22eb90c",
+      "region_id": "confirmed-841761dcd427fd6b-1",
+      "box": [
+        106.29,
+        472.53,
+        1058.176,
+        673.148
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_571_streetClosed2.png",
+          "file_sha256": "418ac98a9de5de924a51d5d57f5d7afce9635ad0dc8aa87ea9c8e158a6b501d7",
+          "image_id": "841761dcd427fd6b075094d189a2d4f34f798db0e40fb6172a9892c8a22eb90c",
+          "width": 1181,
+          "height": 829,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 571,
+            "name": "streetClosed2",
+            "sprites": [
+              {
+                "path_id": 1327,
+                "name": "streetClosed2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "施工警示牌上下各两行，清楚可读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\50.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 79,
+      "image_id": "519795f581bcd91f9844c9672c5ba624ab3c3f527309f9429a66ffb6dd00583a",
+      "region_id": "confirmed-519795f581bcd91f-0",
+      "box": [
+        0.0,
+        46.944,
+        375.54,
+        119.316
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_573_facadeDoor5.png",
+          "file_sha256": "4bd2ef0f742d99cf5f544a3eff6e39b9940d521c3ce653ee40714bf7571364e1",
+          "image_id": "519795f581bcd91f9844c9672c5ba624ab3c3f527309f9429a66ffb6dd00583a",
+          "width": 1138,
+          "height": 652,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 573,
+            "name": "facadeDoor5",
+            "sprites": [
+              {
+                "path_id": 1329,
+                "name": "facadeDoor5"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "同一招牌在图像左边裁切，画面能看到 IGHTBOX。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\14.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 74,
+      "image_id": "7ec547227a6b654d0f6a04ae0202f200be97117a94bbde872e1e7ef00b8c974f",
+      "region_id": "confirmed-7ec547227a6b654d-0",
+      "box": [
+        452.608,
+        1562.624,
+        1595.392,
+        1826.816
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_575_allLayersSmall.png",
+          "file_sha256": "9b2e811c8532e160d035b532ba722f91a45c4113c3b2b5ed978ae777e067e5ca",
+          "image_id": "7ec547227a6b654d0f6a04ae0202f200be97117a94bbde872e1e7ef00b8c974f",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 575,
+            "name": "allLayersSmall",
+            "sprites": [
+              {
+                "path_id": 1331,
+                "name": "allLayersSmall"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "窗口和墨迹图下方的线框游戏标题。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\25.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 80,
+      "image_id": "baa0c3c24a04cdd43628a368198b227c407f4c4f179a548564b01cb350bb6f6b",
+      "region_id": "confirmed-baa0c3c24a04cdd4-0",
+      "box": [
+        385.024,
+        345.6,
+        1599.488,
+        1092.096
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_72_noteBoss2.png",
+          "file_sha256": "64416b4d1b47f0ed8d6c567ff5e7e271e9594e275e58b2a6c171cef596826253",
+          "image_id": "baa0c3c24a04cdd43628a368198b227c407f4c4f179a548564b01cb350bb6f6b",
+          "width": 2048,
+          "height": 1536,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 72,
+            "name": "noteBoss2",
+            "sprites": [
+              {
+                "path_id": 833,
+                "name": "noteBoss2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "窄线纸条写给 Dave，可以读清正文和署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\37.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 81,
+      "image_id": "7471ff4622751f81619531fdfd5cb1eced2367e80ff454d440459749feaab3ee",
+      "region_id": "confirmed-7471ff4622751f81-0",
+      "box": [
+        150.528,
+        178.944,
+        891.904,
+        453.12
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_78_noteMegan2.png",
+          "file_sha256": "8f4ccae340aa974c171a0ade0a995f8f689cac8a3aa3395a09e40beabaf51069",
+          "image_id": "7471ff4622751f81619531fdfd5cb1eced2367e80ff454d440459749feaab3ee",
+          "width": 1024,
+          "height": 768,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 78,
+            "name": "noteMegan2",
+            "sprites": [
+              {
+                "path_id": 839,
+                "name": "noteMegan2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大原图可读到地下室钥匙、归还要求和 Megan 署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\23.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "f6f128cdf13881c4ec9e2ef2e5627dd2e664ed215a65dc617354d06b1f880af7",
+      "region_id": "confirmed-f6f128cdf13881c4-0",
+      "box": [
+        875.52,
+        326.196,
+        1000.32,
+        369.902
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_95_oilified_26N_2.png",
+          "file_sha256": "f1f4a59c96dfbd4aa00b48cf8cbe1d204270dfd0bd9d4fb80be474733ad4f7e5",
+          "image_id": "f6f128cdf13881c4ec9e2ef2e5627dd2e664ed215a65dc617354d06b1f880af7",
+          "width": 1920,
+          "height": 1066,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 95,
+            "name": "oilified_26N_2",
+            "sprites": [
+              {
+                "path_id": 856,
+                "name": "oilified_26N_2"
+              }
+            ]
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "走廊尽头的黄色标牌中央看清 WELCOME，小字未全部确认。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6",
+        "evidence": "tiered\\agent\\21ae559dd75462e52461d895d8833c9da08c3cfced9ba4d620a6567c5e18313d\\49.png",
+        "package_hash": "c8ae9f3f6f135c5f4aebbfc957728ea6d080a3e52bb4c0f66b9bc5d67347fc23"
+      }
+    }
+  ],
+  "scan_hash": "bb6d06cc107885e81bb3f6e1b584e47722905a194c2536f83290d637a976056e",
+  "plan_hash": "b83935523741bc80719c309df6ad47cae3d1a2dbace278887f59e897cb56bf91",
+  "unresolved_image_ids": [
+    "103b3cc82e8ddff83bdcaaee43b3fe21bf0c57a1a41a3aec6bb439a3622cdfea",
+    "1751665a51eb2e7dd6fab65df7379b4e214258629394c6ff64772d8cd001cb89",
+    "18bf6bc95ebf375a1a446d6684bde50ad0b63f69d17f90832377ce09898f9141",
+    "1ad68ba97cb288f3db23543a198d6fd37c4c0882fd2169c6cf1e3503e2497493",
+    "21254fcdbb87a0249e501d6c402413202c987630754c06ea026511e7da2e836b",
+    "25717517422cc9434c036f750dafb2f6bc6883a6205412f827717e1371a3a6c2",
+    "27f1296193a3d3473092348b6c7028f80641609fa375a5203793b3ec49f2c28a",
+    "281c8e12971d716569de8751e25966e822fe246e837b1a86019fd8460ee9012b",
+    "2867a1f7ce92c2c2a01f2b6e9e7f25b396f18f23efa8a6816f61811bf7f29c20",
+    "2b810c0c747995fdfd56a5f135aa8ccf6858ce7525524b9a5d67e728ce98a0b4",
+    "3b79bc27a73951c1c94586596e00415d5d638196eef2f6e409044d959f7f7514",
+    "47549c9cf384761abb9562795f3ce5d8993857324101963af398e365ee2f1613",
+    "519795f581bcd91f9844c9672c5ba624ab3c3f527309f9429a66ffb6dd00583a",
+    "58e24b4adbecf52921a4b778bb5623b40dfc2f35a6817ef25a655ec61999918e",
+    "5a945a279791669c7cf7faefab9fd259dec4496f910d8b35d9b2dc775c5d56e4",
+    "7817471ce64f07d857dd0a7aab03cf5e77c46d7db00d08cd8b20148a7726aa10",
+    "8618ccf73510f0859d1550574840a489b4a4a299d398a13c9552bc99c548eab3",
+    "94543ee4ba0648b429554e0e1b1561e474d8b1eafdff453d5c5b2d075d3c23e9",
+    "9ca4627da088557cfcb4e034591e04d5855d4afc948fe6c8664b2d1d0bba9c10",
+    "a6320597c1385559edc415ffbc29f9693befcce3260a8bd72a7da94848c1caca",
+    "ac7d1fd684d80ece5d253f905ebb04bb6abab74892ad697b456f34e41ec86bec",
+    "acbbbc2cdcc1e0a47cff42a6cc8bfbc4e483caf3934e5277ae7527c726a9130d",
+    "b56c1232c54cc1151c23231861a3e60ffb635566ecd86724de3561adb743eb64",
+    "c773a2d851d55a04bf6efece28d3a96b84d5b9f73a3f850470f3bde01e0a9ad1",
+    "cd0f567b02c3600bde9c5b866a245faa4db5286f0a988341c3c8ee9d82c7bfe4",
+    "df4cf40dc88f067d2cb69c8d489881446a43ef2c25a5566d5b607fcee6ba5a38",
+    "e39a97a4ece66ac95b9f3d0bbd0320d23e3b68f0cd7ac5893d80d0585e26429c",
+    "eccad7872b6addcbde886fd23ee22563004cccbcefafd6e65d7ec93a79fe0df2",
+    "f18d6c45bb59e3f3e662fe07824ac9fd71ccd11cba81339200ce1a4599ca01eb",
+    "f6f128cdf13881c4ec9e2ef2e5627dd2e664ed215a65dc617354d06b1f880af7",
+    "f937e295a470931a5568cc3e8c107c4041d6da14744705bc7439621982e54af4",
+    "f95b5eaac762c0f4e338bff6a1f1de2c7008cc878760281dfd156ba11e217606"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}
