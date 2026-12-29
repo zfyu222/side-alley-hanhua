@@ -1,5 +1,6 @@
 """Build and verify the Side Alley localization payload for Steam Build 25168589."""
 import argparse
+import csv
 import json
 import shutil
 import subprocess
@@ -7,6 +8,8 @@ import sys
 from pathlib import Path
 
 import UnityPy
+from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
 from PIL import Image
 from UnityPy.enums import TextureFormat
 
@@ -166,6 +169,36 @@ def update_images(originals, output, image_patch, previous):
     (output / "text_build.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 
+def build_chinese_font(source_ttf, target_ttf, translated_csv=None, weight=400):
+    """Instantiate a static Regular TTF from the variable Noto Sans SC font.
+
+    Unity's TMP_FontAsset.CreateFontAsset renders variable fonts at their default
+    axis value (wght=100 Thin for NotoSansSC-variable.ttf), making strokes ultra-thin
+    and easily erased by negative _FaceDilate materials.
+    """
+    font = TTFont(str(source_ttf))
+    if "fvar" in font:
+        instantiateVariableFont(font, {"wght": weight}, inplace=True)
+    font.save(str(target_ttf))
+    check = TTFont(str(target_ttf))
+    if "fvar" in check or "gvar" in check:
+        raise ValueError("Static font instantiation left variable font tables intact")
+    if check["OS/2"].usWeightClass != weight:
+        raise ValueError(f"Unexpected instantiated font weight: {check['OS/2'].usWeightClass}")
+    if translated_csv is not None:
+        cmap = check.getBestCmap()
+        missing = set()
+        with Path(translated_csv).open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.reader(handle):
+                if not row:
+                    continue
+                for ch in row[0]:
+                    if ord(ch) >= 0x20 and ord(ch) not in cmap:
+                        missing.add(ch)
+        if missing:
+            raise ValueError(f"Instantiated font misses translated characters: {sorted(missing)[:10]}")
+
+
 def build(originals, output, managed, scene, image_patch=None, lineage=None):
     output.mkdir(parents=True, exist_ok=False)
     support = PROJECT / "scripts/FontSupport/bin/Release/netstandard2.1/SideAlleyChinese.dll"
@@ -185,7 +218,7 @@ def build(originals, output, managed, scene, image_patch=None, lineage=None):
     images = import_images(originals, assets, image_patch) if image_patch else None
     shutil.copyfile(support, binary / support.name)
     font = PROJECT.parents[1] / "Tools/Fonts/NotoSC/NotoSansSC-variable.ttf"
-    shutil.copyfile(font, assets / "SideAlleyChinese.ttf")
+    build_chinese_font(font, assets / "SideAlleyChinese.ttf", PROJECT / "side-alley_text_translated.csv")
     payload = []
     for path in sorted(assets.rglob("*")):
         if not path.is_file():

@@ -20,6 +20,31 @@
       "sha256": "2d09c68f065f41160da282b3b7d95296b6c713855b1e2909c3b96f44f579ff9e"
     }
   ],
-  "legacy": [],
+  "legacy": [
+    {
+      "path": "Side Alley_Data/level1",
+      "sha256": "49d634a765db6d6a5be07da7895c9643e7f8d2820f8307436e82f1784687a51c"
+    },
+    {
+      "path": "Side Alley_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "de9dd54dedfaa4ad3a477c51a97327d6e117e0d0b249e6557785343d599b6581"
+    },
+    {
+      "path": "Side Alley_Data/Managed/SideAlleyChinese.dll",
+      "sha256": "5e85bc67805dc07e2496c28909587102dfb086d69a41eeeac67f0d9bc209539c"
+    },
+    {
+      "path": "Side Alley_Data/resources.assets",
+      "sha256": "39cc2f61d23c0a6b6c788a48d0caacc29711e2767e7103accd65df7881b7bba5"
+    },
+    {
+      "path": "Side Alley_Data/sharedassets1.assets",
+      "sha256": "da2dda56dd018e1b798990b899960fdc52a03e3d15bd7d844c2e134152795faa"
+    },
+    {
+      "path": "Side Alley_Data/SideAlleyChinese.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    }
+  ],
   "strict_original_hashes": true
 }

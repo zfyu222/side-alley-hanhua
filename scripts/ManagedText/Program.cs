@@ -182,6 +182,17 @@ static dnlib.DotNet.MethodDef InstallFontSupport(dnlib.DotNet.ModuleDef module, 
         item.OpCode = dnlib.DotNet.Emit.OpCodes.Call;
         item.Operand = importer.Import(helper.Methods.Single(method => method.Name == name));
     }
+    var slowPrint = manager.Methods.Single(method => method.Name == "slowPrint");
+    var startCoroutine = slowPrint.Body.Instructions.Single(instruction =>
+        instruction.Operand is dnlib.DotNet.IMethod called && called.Name == "StartCoroutine");
+    int callIndex = slowPrint.Body.Instructions.IndexOf(startCoroutine);
+    var nextInst = slowPrint.Body.Instructions[callIndex + 1];
+    if (nextInst.OpCode.Code != dnlib.DotNet.Emit.Code.Pop)
+        throw new InvalidDataException("Unexpected slowPrint IL after StartCoroutine");
+    slowPrint.Body.Instructions.Insert(callIndex, dnlib.DotNet.Emit.Instruction.Create(dnlib.DotNet.Emit.OpCodes.Ldarg_1));
+    startCoroutine.OpCode = dnlib.DotNet.Emit.OpCodes.Call;
+    startCoroutine.Operand = importer.Import(helper.Methods.Single(method => method.Name == "StartPrint"));
+    slowPrint.Body.Instructions.Remove(nextInst);
     start.Body.Instructions.Insert(0, dnlib.DotNet.Emit.Instruction.Create(dnlib.DotNet.Emit.OpCodes.Call,
         importer.Import(helper.Methods.Single(method => method.Name == "Install"))));
     return start;
